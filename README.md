@@ -19,24 +19,9 @@ Implementation of the Real-Time Spherical Array Renderer for binaural reproducti
 
 ---
 
-Contents:
-| [__Requirements__](#requirements) |
-[__Setup__](#setup) |
-[__Quickstart__](#quickstart) |
-[__Execution parameters__](#execution-parameters) |
-[__Execution modes__](#execution-modes) |
-[__Remote Control__](#remote-control) |
-[__Validation - Setup and Execution__](#validation---setup-and-execution) |
-[__Benchmark - Setup and Execution__](#benchmark---setup-and-execution) |
-[__References__](#references) |
-[__Change Log__](#change-log) |
-[__Contributing__](#contributing) |
-[__Credits__](#credits) |
-[__License__](#license) |
-
----
-
 ## Requirements
+<details open><summary>Click to expand</summary><br/>
+
 * _macOS_ (tested on `10.14 Mojave` and `10.15 Catalina`) or _Linux_ (tested on `5.9.1-1-rt19-MANJARO`)<br/>
 (_Windows_ is not supported due to an incompatibility with the current `multiprocessing` implementation)
 * [_JACK_ library][JACK] (`brew install qjackctl` or alternatively [prebuilt installers][JACK] are available)<br/>
@@ -46,8 +31,11 @@ Contents:
 * Installation of the required _Python_ packages (recommended way is to use _Conda_ as described in the [setup section](#setup))
 * __Optional:__ Download of publicly available measurement data for alternative [execution modes](#execution-modes) __(always check the command line output or log files in case the rendering pipeline does not initialize successfully!)__
 * __Optional:__ Install an [_OSC_ client][OSC] for real-time feedback and [remote control](#remote-control) options during runtime
+</details>
 
 ## Setup
+<details open><summary>Click to expand</summary><br/>
+
 * Clone repository with command line or any other _git_ client:<br/>
 `git clone https://github.com/AppliedAcousticsChalmers/ReTiSAR.git`
   * __Alternative:__ Download and extract snapshot manually from provided URL (not recommended due to not being able to pull updates)
@@ -62,8 +50,11 @@ Contents:
   `conda env create --file environment.yml --force`
   * Activate created _Conda_ environment:<br/>
   `conda activate ReTiSAR`
+</details>
 
 ## Quickstart
+<details open><summary>Click to expand</summary><br/>
+
 * Follow [requirements](#requirements) and [setup](#setup) instructions
 * During first execution, some small amount of additional mandatory external measurement data will be downloaded automatically, see remark in [execution modes](#execution-modes) __(requires Internet connection)__
 * Start _JACK_ server with desired sampling rate (all demo configurations are in 48 kHz) preferably with the _QjackCtl_ application or terminal:</br>
@@ -90,10 +81,14 @@ __Rendering performance &mdash;__ Follow these remarks to expect continuous and 
   * Check _JACK_ system load (e.g. _QjackCtl_ or [OSC_Remote_Demo.pd](#remote-control)) to be below approx. 95% load, in order to prevent dropouts (i.e. the OS reported overall system load is not a good indicator).
   * Check _JACK_ detected dropouts ("xruns" indicated during execution).
   * Most of all, use your ears! If something sounds strange, there is probably something going wrong... ;)
+</details>
 
-__Always check the command line output or generated log files in case the rendering pipeline does not initialize successfully!__
+> [!TIP]
+> Always check the command line output or generated log files in case the rendering pipeline does not initialize successfully.
 
 ## Execution parameters
+<details><summary>Click to expand</summary><br/>
+
 The following parameters are all optional and available in combinations with the named execution modes subsequently:<br/>
 * Run with a specific processing block size (_choose the value according to the individual rendering configuration and performance of your system_)<br/>
   * The largest block size (the best performance but noticeable input latency):<br/>
@@ -168,8 +163,11 @@ The following parameters are all optional and available in combinations with the
   * Eigenmike noise coloration by IIR filtering from [[10]](#references):<br/>
   `python -m ReTiSAR -gt=NOISE_IIR_EIGENMIKE -gl=-30 -gm=FALSE`
 * For further [configuration parameters](#execution-parameters), check __Alternative 1__ and __Alternative 2__ above!
+</details>
 
 ## Execution modes
+<details><summary>Click to expand</summary><br/>
+
 This section list all the conceptually different rendering modes of the pipeline. Most of the other beforehand introduced [execution parameters](#execution-parameters) can be combined with the mode-specific parameters. In case no manual value for all specific rendering parameters is provided (as in the following examples), their respective default values will be used.
 
 __Most execution modes require additional external measurement data, which cannot be republished here.__ However, all provided examples are based on publicly available research data. Respective files are represented here by provided source reference files (see [res/](res/.)), containing a source URL and potentially further instructions. In case the respective resource data file is not yet available on your system, download instructions will be shown in the command line output and generated log files.
@@ -216,8 +214,11 @@ Note that the [rendering performance](#quickstart) is mostly determined by the c
 `python -m ReTiSAR -tt=AUTO_ROTATE -s=res/source/Drums_48.wav -art=NONE -hr=res/HRIR/KU100_THK/BRIR_CR1_VSA_110RS_L_SSR_SFA_-37_SOFA_RFI.wav -hrt=BRIR_SSR -hrl=-12`
 * Run as "binauralizer" for an arbitrary number of virtual sound sources via HRTF (partitioned convolution in frequency domain) for any HRIR compatible to the _SoundScape Renderer_:<br/>
 `python -m ReTiSAR -tt=AUTO_ROTATE -s=res/source/PinkMartini_Lilly_44.wav -sp="[(30, 0),(-30, 0)]" -art=NONE -hr=res/HRIR/FABIAN_TUB/hrirs_fabian.wav -hrt=HRIR_SSR` __(provide respective source file and source positions!)__
+</details>
 
 ## Remote Control
+<details><summary>Click to expand</summary><br/>
+
 * __During runtime__, certain parameters of the application can be remote controlled via _Open Sound Control_. Individual clients can be accessed by targeting them with specific _OSC_ commands on port `5005` __[default]__.<br/>
 Depending on the current configuration and rendering mode different commands are available i.e., arbitrary combinations of the following targets and values:<br/>
 `/generator/volume 0`, `/generator/volume -12` (set any client output volume in dBFS),<br/>
@@ -236,8 +237,11 @@ Depending on the current configuration and rendering mode different commands are
 `/load 100` (the current JACK system load)
 * In the package included is an example remote control client implemented for [_"vanilla" PD_](https://puredata.info/), see further instructions in [OSC_Remote_Demo.pd](res/OSC_Remote_Demo.pd).
 ![Screenshot of OSC_Remote_Demo.pd](res/OSC_Remote_Demo.jpg)
+</details>
 
 ## Validation - Setup and Execution
+<details><summary>Click to expand</summary><br/>
+
 * Install [_ecasound_ library](https://ecasound.seul.org/ecasound/download.php) for signal playback and capture __with _JACK_ support__:<br/>
 `brew install ecasound`
 * __Optional:__ Install [_sendosc_](https://github.com/yoggy/sendosc) tool to be used for automation in shell scripts:<br/>
@@ -254,8 +258,11 @@ Depending on the current configuration and rendering mode different commands are
   `./res/research/validation/record_snr.sh`
   * Open (and run) _MATLAB_ analysis script to execute an SNR comparison of beforehand captured signals:<br/>
   `open ./res/research/validation/calculate_snr.m`
+</details>
 
 ## Benchmark - Setup and Execution
+<details><summary>Click to expand</summary><br/>
+
 * Install additionally required _Python_ packages into _Conda_ environment:<br/>
 `conda env update --file environment_dev.yml`
 * Run the _JACK_ server with arbitrary sampling rate via _QjackCtl_ or in a new command line window (`[CMD]+[T]`):<br/>
@@ -265,8 +272,11 @@ Depending on the current configuration and rendering mode different commands are
 * Run in benchmark mode, instantiating as many rendering _JACK_ clients as possible with one convolver instance (10-15 minutes):<br/>
 `python -m ReTiSAR --BENCHMARK_MODE=PARALLEL_CLIENTS`
 * Find generated results in the specified files at the end of the script.
+</details>
 
 ## References
+<details><summary>Click to expand</summary><br/>
+
 [[1]](https://research.chalmers.se/en/publication/509494) H. Helmholz, C. Andersson, and J. Ahrens, “Real-Time Implementation of Binaural Rendering of High-Order Spherical Microphone Array Signals,” in Fortschritte der Akustik -- DAGA 2019, 2019, pp. 1462–1465.<br/>
 [[2]](https://research.chalmers.se/en/publication/516281) H. Helmholz, T. Lübeck, J. Ahrens, S. V. Amengual Garí, D. Lou Alon, and R. Mehra, “Updates on the Real-Time Spherical Array Renderer (ReTiSAR),” in Fortschritte der Akustik -- DAGA 2020, 2020, pp. 1169–1172.<br/>
 [[3]](https://audiogroup.web.th-koeln.de/FILES/ICSA2011_SOFiA_PAPER.pdf) B. Bernschütz, C. Pörschmann, S. Spors, and S. Weinzierl, “SOFiA Sound Field Analysis Toolbox,” in International Conference on Spatial Audio, 2011, pp. 7–15.<br/>
@@ -281,6 +291,7 @@ Depending on the current configuration and rendering mode different commands are
 [[12]](https://pdfs.semanticscholar.org/3c9a/ed0153b9eb94947953ddb326c3de29ae5f75.pdf) C. Hohnerlein and J. Ahrens, “Spherical Microphone Array Processing in Python with the sound_field_analysis-py Toolbox,” in Fortschritte der Akustik -- DAGA 2017, 2017, pp. 1033–1036.<br/>
 [[13]](https://ieeexplore.ieee.org/document/9054434/) H. Helmholz, J. Ahrens, D. Lou Alon, S. V. Amengual Garí, and R. Mehra, “Evaluation of Sensor Self-Noise In Binaural Rendering of Spherical Microphone Array Signals,” in International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2020, pp. 161–165, doi: 10.1109/ICASSP40776.2020.9054434.<br/>
 [[14]](https://ieeexplore.ieee.org/document/9622151/) H. Helmholz, D. Lou Alon, S. V. Amengual Garí, and J. Ahrens, “Effects of Additive Noise in Binaural Rendering of Spherical Microphone Array Signals,” IEEE/ACM Trans. Audio, Speech, Lang. Process., vol. 29, pp. 3642–3653, 2021, doi: 10.1109/TASLP.2021.3129359.
+</details>
 
 ## Change Log
 See [CHANGE_LOG](CHANGE_LOG.md) for full details.
@@ -300,7 +311,7 @@ This work was funded by [Facebook Reality Labs](https://research.fb.com/category
 ## License
 This software is licensed under a Non-Commercial Software License (see [LICENSE](LICENSE) for full details).
 
-Copyright (c) 2018<br/>
+Copyright © 2018<br/>
 Division of Applied Acoustics<br/>
 Chalmers University of Technology
 
