@@ -5,8 +5,8 @@ Implementation of the Real-Time Spherical Array Renderer for binaural reproducti
 
 ![Badge_OS](https://img.shields.io/badge/platform-osx--64%20|%20linux--64-lightgrey)
 [![Badge_Python](https://img.shields.io/badge/python-3.7%20|%203.8%20|%203.9-brightgreen)][Python]
-[![Badge Version](https://badge.fury.io/gh/AppliedAcousticsChalmers%2FReTiSAR.svg)](https://github.com/AppliedAcousticsChalmers/ReTiSAR/releases)
-[![Badge_LastCommit](https://img.shields.io/github/last-commit/AppliedAcousticsChalmers/ReTiSAR)](https://github.com/AppliedAcousticsChalmers/ReTiSAR/commit/master) <br/>
+[![Badge Version](https://img.shields.io/github/v/release/AppliedAcousticsChalmers/ReTiSAR.svg)](https://github.com/AppliedAcousticsChalmers/ReTiSAR/releases)
+[![Badge_LastCommit](https://img.shields.io/github/last-commit/AppliedAcousticsChalmers/ReTiSAR/main)](https://github.com/AppliedAcousticsChalmers/ReTiSAR/commit/main) <br/>
 [![Badge_CommitActivity](https://img.shields.io/github/commit-activity/m/AppliedAcousticsChalmers/ReTiSAR)](https://github.com/AppliedAcousticsChalmers/ReTiSAR/commits/master)
 ![Badge_CodeSize](https://img.shields.io/github/languages/code-size/AppliedAcousticsChalmers/ReTiSAR)
 ![Badge_RepoSize](https://img.shields.io/github/repo-size/AppliedAcousticsChalmers/ReTiSAR)
