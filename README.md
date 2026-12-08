@@ -234,7 +234,7 @@ Depending on the current configuration and rendering mode different commands are
 `/renderer/load 100` (the current client load),<br/>
 `/tracker/AzimElevTilt 0.0 0.0 0.0` (the current head orientation),<br/>
 `/load 100` (the current JACK system load)
-* In the package included is an example remote control client implemented for [_"vanilla" PD_](http://puredata.info/), see further instructions in [OSC_Remote_Demo.pd](res/OSC_Remote_Demo.pd).
+* In the package included is an example remote control client implemented for [_"vanilla" PD_](https://puredata.info/), see further instructions in [OSC_Remote_Demo.pd](res/OSC_Remote_Demo.pd).
 ![Screenshot of OSC_Remote_Demo.pd](res/OSC_Remote_Demo.jpg)
 
 ## Validation - Setup and Execution
@@ -269,15 +269,15 @@ Depending on the current configuration and rendering mode different commands are
 ## References
 [[1]](https://research.chalmers.se/en/publication/509494) H. Helmholz, C. Andersson, and J. Ahrens, “Real-Time Implementation of Binaural Rendering of High-Order Spherical Microphone Array Signals,” in Fortschritte der Akustik -- DAGA 2019, 2019, pp. 1462–1465.<br/>
 [[2]](https://research.chalmers.se/en/publication/516281) H. Helmholz, T. Lübeck, J. Ahrens, S. V. Amengual Garí, D. Lou Alon, and R. Mehra, “Updates on the Real-Time Spherical Array Renderer (ReTiSAR),” in Fortschritte der Akustik -- DAGA 2020, 2020, pp. 1169–1172.<br/>
-[[3]](http://audiogroup.web.th-koeln.de/FILES/ICSA2011_SOFiA_PAPER.pdf) B. Bernschütz, C. Pörschmann, S. Spors, and S. Weinzierl, “SOFiA Sound Field Analysis Toolbox,” in International Conference on Spatial Audio, 2011, pp. 7–15.<br/>
+[[3]](https://audiogroup.web.th-koeln.de/FILES/ICSA2011_SOFiA_PAPER.pdf) B. Bernschütz, C. Pörschmann, S. Spors, and S. Weinzierl, “SOFiA Sound Field Analysis Toolbox,” in International Conference on Spatial Audio, 2011, pp. 7–15.<br/>
 [[4]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8683751&tag=1) C. Hold, H. Gamper, V. Pulkki, N. Raghuvanshi, and I. J. Tashev, “Improving Binaural Ambisonics Decoding by Spherical Harmonics Domain Tapering and Coloration Compensation,” in International Conference on Acoustics, Speech and Signal Processing, 2019, pp. 261–265, doi: 10.1109/ICASSP.2019.8683751.<br/>
-[[5]](http://asa.scitation.org/doi/10.1121/1.4983652) Z. Ben-Hur, F. Brinkmann, J. Sheaffer, S. Weinzierl, and B. Rafaely, “Spectral Equalization in Binaural Signals Represented by Order-Truncated Spherical Harmonics,” J. Acoust. Soc. Am., vol. 141, no. 6, pp. 4087–4096, 2017, doi: 10.1121/1.4983652.<br/>
-[[6]](http://www.audiogroup.web.fh-koeln.de/FILES/AIA-DAGA2013_HRIRs.pdf) B. Bernschütz, “A Spherical Far Field HRIR/HRTF Compilation of the Neumann KU 100,” in Fortschritte der Akustik -- AIA/DAGA 2013, 2013, pp. 592–595, doi: 10.5281/zenodo.3928296.<br/>
-[[7]](http://www.aes.org/e-lib/browse.cfm?elib=16781) P. Majdak et al., “Spatially Oriented Format for Acoustics: A Data Exchange Format Representing Head-Related Transfer Functions,” in AES Convention 134, 2013, pp. 262–272.<br/>
+[[5]](https://doi.org/10.1121/1.4983652) Z. Ben-Hur, F. Brinkmann, J. Sheaffer, S. Weinzierl, and B. Rafaely, “Spectral Equalization in Binaural Signals Represented by Order-Truncated Spherical Harmonics,” J. Acoust. Soc. Am., vol. 141, no. 6, pp. 4087–4096, 2017, doi: 10.1121/1.4983652.<br/>
+[[6]](https://audiogroup.web.th-koeln.de/FILES/AIA-DAGA2013_HRIRs.pdf) B. Bernschütz, “A Spherical Far Field HRIR/HRTF Compilation of the Neumann KU 100,” in Fortschritte der Akustik -- AIA/DAGA 2013, 2013, pp. 592–595, doi: 10.5281/zenodo.3928296.<br/>
+[[7]](https://aes.org/publications/elibrary-page/?id=16781) P. Majdak et al., “Spatially Oriented Format for Acoustics: A Data Exchange Format Representing Head-Related Transfer Functions,” in AES Convention 134, 2013, pp. 262–272.<br/>
 [[8]](https://www.york.ac.uk/sadie-project/database.html) C. Armstrong, L. Thresh, D. Murphy, and G. Kearney, “A Perceptual Evaluation of Individual and Non-Individual HRTFs: A Case Study of the SADIE II Database,” Appl. Sci., vol. 8, no. 11, pp. 1–21, 2018, doi: 10.3390/app8112029.<br/>
 [[9]](https://depositonce.tu-berlin.de/handle/11303/6153.5) F. Brinkmann et al., “The FABIAN Head-Related Transfer Function Data Base.” Technische Universität Berlin, Berlin, Germany, 2017, doi: 10.14279/depositonce-5718.5.<br/>
 [[10]](https://hal.archives-ouvertes.fr/hal-03235341) H. Helmholz, D. Lou Alon, S. V. Amengual Garí, and J. Ahrens, “Instrumental Evaluation of Sensor Self-Noise in Binaural Rendering of Spherical Microphone Array Signals,” in Forum Acusticum, 2020, pp. 1349–1356, doi: 10.48465/fa.2020.0074.<br/>
-[[11]](http://www.audiogroup.web.fh-koeln.de/FILES/VDT2012_WDRIRC.pdf) P. Stade, B. Bernschütz, and M. Rühl, “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios,” in 27th Tonmeistertagung -- VDT International Convention, 2012, pp. 551–567.<br/>
+[[11]](https://audiogroup.web.th-koeln.de/FILES/VDT2012_WDRIRC.pdf) P. Stade, B. Bernschütz, and M. Rühl, “A Spatial Audio Impulse Response Compilation Captured at the WDR Broadcast Studios,” in 27th Tonmeistertagung -- VDT International Convention, 2012, pp. 551–567.<br/>
 [[12]](https://pdfs.semanticscholar.org/3c9a/ed0153b9eb94947953ddb326c3de29ae5f75.pdf) C. Hohnerlein and J. Ahrens, “Spherical Microphone Array Processing in Python with the sound_field_analysis-py Toolbox,” in Fortschritte der Akustik -- DAGA 2017, 2017, pp. 1033–1036.<br/>
 [[13]](https://ieeexplore.ieee.org/document/9054434/) H. Helmholz, J. Ahrens, D. Lou Alon, S. V. Amengual Garí, and R. Mehra, “Evaluation of Sensor Self-Noise In Binaural Rendering of Spherical Microphone Array Signals,” in International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2020, pp. 161–165, doi: 10.1109/ICASSP40776.2020.9054434.<br/>
 [[14]](https://ieeexplore.ieee.org/document/9622151/) H. Helmholz, D. Lou Alon, S. V. Amengual Garí, and J. Ahrens, “Effects of Additive Noise in Binaural Rendering of Spherical Microphone Array Signals,” IEEE/ACM Trans. Audio, Speech, Lang. Process., vol. 29, pp. 3642–3653, 2021, doi: 10.1109/TASLP.2021.3129359.
@@ -289,11 +289,11 @@ See [CHANGE_LOG](CHANGE_LOG.md) for full details.
 See [CONTRIBUTING](CONTRIBUTING.md) for full details.
 
 ## Credits
-Written by [Hannes Helmholz](http://www.ta.chalmers.se/people/hannes-helmholz/).
+Written by [Hannes Helmholz](https://www.ta.chalmers.se/people/hannes-helmholz/).
 
-Scientific supervision by [Jens Ahrens](http://www.ta.chalmers.se/people/jens-ahrens/).
+Scientific supervision by [Jens Ahrens](https://www.ta.chalmers.se/people/jens-ahrens/).
 
-Contributions by [Carl Andersson](http://www.ta.chalmers.se/people/carl-andersson/) and [Tim Lübeck](https://www.th-koeln.de/personen/tim.luebeck/).
+Contributions by [Carl Andersson](https://www.ta.chalmers.se/people/carl-andersson/) and [Tim Lübeck](https://www.th-koeln.de/personen/tim.luebeck/).
 
 This work was funded by [Facebook Reality Labs](https://research.fb.com/category/augmented-reality-virtual-reality/).
 
@@ -307,6 +307,6 @@ Chalmers University of Technology
 [JACK]: https://github.com/jackaudio/jack2-releases/releases
 [Conda]: https://conda.io/en/master/miniconda.html
 [Python]: https://www.python.org/downloads/
-[OSC]: http://opensoundcontrol.org/implementations
+[OSC]: https://opensoundcontrol.stanford.edu/page-list.html#implementations
 [SOFA]: https://www.sofaconventions.org/mediawiki/index.php/SOFA_(Spatially_Oriented_Format_for_Acoustics
-[FFTW]: http://www.fftw.org/fftw3_doc/Planner-Flags.html
+[FFTW]: https://www.fftw.org/fftw3_doc/Planner-Flags.html

@@ -3,7 +3,7 @@
 # usage e.g.
 # ./res/validation/record_ir.sh
 #
-# dependency: http://www.eca.cx/ecasound/download.php
+# dependency: https://github.com/kaivehmanen/ecasound/
 # dependency: https://github.com/yoggy/sendosc
 
 run_and_record() {
@@ -57,7 +57,7 @@ CONFIG_BASE="--STUDY_MODE ${CONFIG_BASE}"
 
 SECONDS=0 # measure execution time
 if ! type "ecasound" >/dev/null 2>&1; then
-    printf "library \"ecasound\" not found, see http://www.eca.cx/ecasound/download.php.\n ... interrupted.\n"
+    printf "library \"ecasound\" not found, see https://github.com/kaivehmanen/ecasound/.\n ... interrupted.\n"
     exit
 fi
 
